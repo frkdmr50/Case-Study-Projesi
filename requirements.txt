@@ -1,0 +1,18 @@
+# Veri analizi
+pandas==2.1.1
+numpy==1.26.2
+
+# Görselleştirme
+matplotlib==3.8.1
+seaborn==0.12.3
+
+# Makine Öğrenimi
+scikit-learn==1.3.1
+xgboost==1.7.7        # Eğer XGBoost modeli kullandıysan
+lightgbm==4.4.0       # Eğer LightGBM modeli kullandıysan
+
+# Notebook çalıştırmak için
+jupyter==1.0.0
+
+# Opsiyonel ama faydalı
+joblib==1.3.2         # Model kaydetmek/yüklemek için
